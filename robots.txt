@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kingjson779.github.io/nextwave-tech/sitemap.xml
